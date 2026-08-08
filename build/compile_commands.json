@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/tinabe/Documents/Projects/paradajka/build",
+  "command": "/usr/bin/c++ -DWXUSINGDLL -D_FILE_OFFSET_BITS=64 -D__WXGTK__ -isystem /usr/lib/x86_64-linux-gnu/wx/include/gtk3-unicode-3.2 -isystem /usr/include/wx-3.2  -pthread -g -o CMakeFiles/paradajka.dir/src/main.cpp.o -c /home/tinabe/Documents/Projects/paradajka/src/main.cpp",
+  "file": "/home/tinabe/Documents/Projects/paradajka/src/main.cpp",
+  "output": "CMakeFiles/paradajka.dir/src/main.cpp.o"
+}
+]

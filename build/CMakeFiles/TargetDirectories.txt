@@ -1,0 +1,3 @@
+/home/tinabe/Documents/Projects/paradajka/build/CMakeFiles/paradajka.dir
+/home/tinabe/Documents/Projects/paradajka/build/CMakeFiles/edit_cache.dir
+/home/tinabe/Documents/Projects/paradajka/build/CMakeFiles/rebuild_cache.dir
